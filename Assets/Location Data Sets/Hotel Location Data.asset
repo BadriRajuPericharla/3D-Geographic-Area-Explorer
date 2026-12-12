@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   locationKey: Park
   locationName: Hotel
-  description: This Is The Building Which Can Provide Rooms And Food Items To The
-    Visitors
+  description: A welcoming hotel offering comfortable rooms, friendly service, and
+    a relaxing stay.
   locationImage: {fileID: 21300000, guid: a2dc77ee7e5e27d4799c89609323e29d, type: 3}

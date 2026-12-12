@@ -14,5 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   locationKey: WaterPark
   locationName: Water Park
-  description: This Is The Water Park Where You Will Have More Fun...
+  description: A fun-filled destination with exciting water slides, refreshing pools,
+    and attractions for all ages.
   locationImage: {fileID: 21300000, guid: 85350a4863c00ce408ed8f363b34081d, type: 3}
